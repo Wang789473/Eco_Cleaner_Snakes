@@ -1,3 +1,4 @@
+# 更新后的 README.md（含游戏演示视频）
 # Eco Cleaner Snakes 🐍♻️  
 A fun 2-player competitive snake game with an environmental twist! Two snakes compete to clean up trash in their ecosystem, promoting awareness about environmental cleanup through engaging gameplay.  
 
@@ -12,6 +13,15 @@ A fun 2-player competitive snake game with an environmental twist! Two snakes co
 - **9 Unique Trash Types**: Diverse visual assets for trash items to keep gameplay fresh.  
 - **Real-Time Feedback**: Live score tracking + boost cooldown indicators, so players always know their status.  
 - **Smooth Controls**: Responsive movement with anti-U-turn logic (no accidental reverse direction) and collision detection.  
+
+
+## 🎬 Gameplay Demonstration  
+A video showing core gameplay (controls, boost usage, trash collection, and game flow) is included in the project folder:  
+- File name: `Gameplay demonstration video.mp4`  
+- Content: Walkthrough of 1 full game round, highlighting:  
+  - How to move and use turbo boosts (V/B keys).  
+  - Trash collection and snake growth.  
+  - Collision scenarios and winner 
 
 
 ## 🎯 How to Play  
@@ -54,9 +64,7 @@ A fun 2-player competitive snake game with an environmental twist! Two snakes co
 
 ### How to Run the Game  
 1. Download or clone the project folder.  
-2. Ensure all files are in the same directory:  
-   - Main script: `eco_cleaner_snakes.py`  
-   - Trash images: `trash1.png` ~ `trash9.png` (no missing files—game uses red squares as fallback if images fail to load).  
+2. Ensure all files are in the same directory (see **Project Structure** below—no missing core files).  
 3. Open a terminal/command prompt, navigate to the project folder, and run:  
    ```bash
    python eco_cleaner_snakes.py
@@ -130,6 +138,7 @@ eco-cleaner-snakes/
 ├── trash7.png               # Trash image 7
 ├── trash8.png               # Trash image 8
 ├── trash9.png               # Trash image 9
+├── Gameplay demonstration video.mp4  # Video showing core gameplay
 └── README.md                # Project documentation (this file)
 ```  
 
